@@ -49,6 +49,11 @@ namespace omtplugin
                 {
                     libvmxPath = Environment.GetFolderPath(Environment.SpecialFolder.CommonApplicationData) + @"\obs-studio\plugins\omtplugin\bin\64bit\libvmx.dll";
                 }
+                //OBS 33 path
+                if (!File.Exists(libvmxPath))
+                {
+                    libvmxPath = Environment.GetFolderPath(Environment.SpecialFolder.CommonApplicationData) + @"\obs-studio\plugins\omtplugin\libvmx.dll";
+                }
                 if (File.Exists(libvmxPath))
                 {
                     OMTPlatform.GetInstance().OpenLibrary(libvmxPath);

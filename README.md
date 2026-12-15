@@ -62,10 +62,10 @@ The install instructions below are based on Linux Distributions using the **APT*
 sudo apt update
 ```
 
-2. Install dotnet 8
+2. Install dotnet 10
 
 ```
-curl -sSL https://dot.net/v1/dotnet-install.sh | bash /dev/stdin --channel 8.0
+curl -sSL https://dot.net/v1/dotnet-install.sh | bash /dev/stdin --channel 10.0
 
 echo 'export DOTNET_ROOT=$HOME/.dotnet' >> ~/.bashrc
 echo 'export PATH=$PATH:$HOME/.dotnet' >> ~/.bashrc
@@ -113,6 +113,6 @@ chmod 755 buildlinuxx64.sh
 8. Copy libraries into OBS plugins directory
 
 ```
-sudo cp ~/omtplugin/bin/Release/net8.0/linux-x64/native/omtplugin.so /usr/lib/x86_64-linux-gnu/obs-plugins/
+sudo cp ~/omtplugin/bin/Release/net10.0/linux-x64/native/omtplugin.so /usr/lib/x86_64-linux-gnu/obs-plugins/
 sudo cp ~/libvmx/build/libvmx.so /usr/lib/x86_64-linux-gnu/obs-plugins/
 ```
